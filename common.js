@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
     link.href = 'images/logo.jpg';
 
-    // 2. Header (Contact link aur admztechnovation0nline naam ke saath)
+    // 2. Header (Logo + Contact link + admztechnovation0nline naam)
     const header = document.querySelector("header");
     if (header) {
         header.innerHTML = `
@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", function () {
         `;
     }
 
-    // 3. Footer (Logo + Disclaimer text + Contact link ke saath)
+    // 3. Footer (Logo + Disclaimer text + Contact link)
     const footer = document.querySelector("footer");
     if (footer) {
         footer.innerHTML = `
@@ -53,12 +53,12 @@ document.addEventListener("DOMContentLoaded", function () {
         `;
     }
 
-    // 4. Article ke beech ki Reference Images
+    // 4. Post-1 aur Post-2 ki Exact Reference Images
     const pageImages = {
-        "about-img": "images/about-banner.jpg",
-        "post1-img1": "images/post1-photo1.jpg",
-        "post1-img2": "images/post1-photo2.jpg",
-        "post2-img1": "images/post2-photo1.jpg"
+        "post1-img1": "images/firestick-issue-1.jpg",
+        "post1-img2": "images/firestick-issue-2.jpg",
+        "post2-img1": "images/wifi-slow-1.jpg",
+        "post2-img2": "images/wifi-slow-2.jpg"
     };
 
     document.querySelectorAll("[data-img]").forEach(function (box) {
